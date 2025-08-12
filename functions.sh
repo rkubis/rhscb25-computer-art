@@ -4,6 +4,8 @@ COMPUTER_ART_TEXTER_URL="https://tholman.com/texter/"
 COMPUTER_ART_POLLOCK_URL="http://jacksonpollock.org/"
 # Define URL for Spirograph tool
 COMPUTER_ART_SPIROGRAPH_URL="https://nathanfriend.io/inspiral-web/"
+#Define URL for Suno AI tool
+COMPUTER_ART_SUNO_URL="https://suno.com/"
 # Define the server for uploading files
 COMPUTER_ART_UPLOAD_URL="http://radimkubis.cz/rhscb25/gallery/upload.php"
 
@@ -34,6 +36,11 @@ function pollock() {
 # Open page with Spirograph online tool
 function spirograph() {
     openurl $COMPUTER_ART_SPIROGRAPH_URL
+}
+
+# Open page with Suno AI online tool
+function suno() {
+    openurl $COMPUTER_ART_SUNO_URL
 }
 
 # Upload a file to the server
